@@ -406,11 +406,11 @@
       "opponent": "Ohio State",
       "spread": 4.5,
       "locked": false,
-      "gameFinished": false,
-      "michiganWon": null,
-      "michiganCovered": null,
-      "michiganScore": null,
-      "opponentScore": null,
+      "gameFinished": true,
+      "michiganWon": false,
+      "michiganCovered": false,
+      "michiganScore": 0,
+      "opponentScore": 45,
       "picks": {
         "lander": {
           "winPick": true,
