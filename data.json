@@ -404,7 +404,7 @@
       "week": 12,
       "date": "2026-11-28",
       "opponent": "Ohio State",
-      "spread": 4.5,
+      "spread": 10.5,
       "locked": false,
       "gameFinished": true,
       "michiganWon": false,
@@ -413,9 +413,9 @@
       "opponentScore": 45,
       "picks": {
         "lander": {
-          "winPick": true,
-          "coverPick": true,
-          "pointsAwarded": 0
+          "winPick": false,
+          "coverPick": false,
+          "pointsAwarded": 2
         },
         "juan": {
           "winPick": true,
@@ -423,14 +423,14 @@
           "pointsAwarded": 0
         },
         "diego": {
-          "winPick": true,
+          "winPick": false,
           "coverPick": true,
-          "pointsAwarded": 0
+          "pointsAwarded": 1
         },
         "freddy": {
-          "winPick": true,
+          "winPick": false,
           "coverPick": true,
-          "pointsAwarded": 0
+          "pointsAwarded": 1
         }
       }
     }
